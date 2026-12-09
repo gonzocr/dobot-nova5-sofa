@@ -1,0 +1,14 @@
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editores y sistema operativo
+.vscode/
+.DS_Store
+*~
+
+# Archivos de RoboDK que no necesitas versionar
+*.robot
+*.rdk
